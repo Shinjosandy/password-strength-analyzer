@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">CYBERSECURITY MINI PROJECT</p>
+      <h1>Password Strength Analyzer</h1>
+      <p class="subtitle">Check your password strength and learn how to make it safer.</p>
+    </header>
+
+    <section class="panel">
+      <label for="password">Enter a password</label>
+      <div class="password-row">
+        <input id="password" type="password" placeholder="Type a password to analyze"
+               autocomplete="off" spellcheck="false">
+        <button id="togglePassword" class="secondary" type="button">Show</button>
+      </div>
+
+      <div class="strength-heading">
+        <span>Strength</span>
+        <strong id="strengthLabel" aria-live="polite">Not evaluated</strong>
+      </div>
+      <div class="meter" role="progressbar" aria-label="Password strength" aria-valuemin="0"
+           aria-valuemax="100" aria-valuenow="0" id="strengthMeter">
+        <div id="meterFill"></div>
+      </div>
+
+      <h2>Security checklist</h2>
+      <ul class="checks">
+        <li id="lengthCheck">At least 12 characters</li>
+        <li id="upperCheck">Contains an uppercase letter (A–Z)</li>
+        <li id="lowerCheck">Contains a lowercase letter (a–z)</li>
+        <li id="numberCheck">Contains a number (0–9)</li>
+        <li id="symbolCheck">Contains a special character</li>
+        <li id="repeatCheck">Avoids repeated characters and simple sequences</li>
+      </ul>
+
+      <div class="suggestion" id="suggestionBox" aria-live="polite">
+        Enter a password to see improvement suggestions.
+      </div>
+
+      <div class="actions">
+        <button id="generateButton" type="button">Generate strong password</button>
+        <button id="copyButton" class="secondary" type="button">Copy password</button>
+      </div>
+      <p id="notice" class="notice" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <strong>Privacy:</strong> This demo analyzes the password locally in your browser.
+      It does not send or save your password.
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
