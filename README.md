@@ -25,7 +25,28 @@ A browser-based cybersecurity mini project that evaluates password strength base
 
 The following screenshots demonstrate the different password strength levels and password generation functionality.
 
-\<table>   \<tr>     \<td align="center">       \<b>Weak Password\</b>\<br/>       \<img src="screenshots/weak-password.png" width="100%" alt="Weak password analysis"/>     \</td>     \<td align="center">       \<b>Moderate Password\</b>\<br/>       \<img src="screenshots/moderate-password.png" width="100%" alt="Moderate password analysis"/>     \</td>   \</tr>   \<tr>     \<td align="center">       \<b>Strong Password\</b>\<br/>       \<img src="screenshots/strong-password.png" width="100%" alt="Strong password analysis"/>     \</td>     \<td align="center">       \<b>Generated Password\</b>\<br/>       \<img src="screenshots/generated-password.png" width="100%" alt="Generated password"/>     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td align="center">
+      <b>Weak Password</b><br/>
+      <img src="./screenshots/weak-password.png" width="100%" alt="Weak password analysis"/>
+    </td>
+    <td align="center">
+      <b>Moderate Password</b><br/>
+      <img src="./screenshots/moderate-password.png" width="100%" alt="Moderate password analysis"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Strong Password</b><br/>
+      <img src="./screenshots/strong-password.png" width="100%" alt="Strong password analysis"/>
+    </td>
+    <td align="center">
+      <b>Generated Password</b><br/>
+      <img src="./screenshots/generated-password.png" width="100%" alt="Generated password"/>
+    </td>
+  </tr>
+</table>
 
 ## 💻 How to Run the Project
 
